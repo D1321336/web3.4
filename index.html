@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>POPCAT CLASSIC</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: sans-serif; /* 字型 */
+        }
+
+        .container {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background-color: #bdaa90;
+        }
+
+        .title-box {
+            width: 80%;
+            max-width: 600px; /* 最大寬度 */
+            margin-top: 2em;
+        }
+
+        .title-box img {
+            width: 100%;
+        }
+
+        #p {
+            flex: 1; /* 填滿剩餘空間 */
+            width: 100%;
+            max-width: 800px; /* 最大寬度 */
+            display: flex;
+            justify-content: center;
+            align-items: flex-end; /* 文字靠下 */
+            color: white;
+            font-size: 80px;
+            -webkit-text-stroke: 3px black;
+            user-select: none; /* 防止文字被選取 */
+
+            background-image: url("imgs/p.png");
+            background-position: bottom;
+            background-size: contain;
+            background-repeat: no-repeat;
+        }
+
+        #op {
+            flex: 1;
+            width: 100%;
+            max-width: 800px;
+            background-image: url("imgs/op.png");
+            background-position: bottom;
+            background-size: contain;
+            background-repeat: no-repeat;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="title-box">
+            <img src="imgs/popcat.svg" alt="POPCAT CLASSIC">
+        </div>
+
+        <div class="cat-img" id="p">0</div>
+        <!-- <div id="op"></div> -->
+    </div>
+</body>
+</html>
