@@ -32,7 +32,7 @@
             max-width: 800px; /* 最大寬度 */
             display: flex;
             justify-content: center;
-            align-items: flex-end; /* 文字靠下 */
+            align-items: flex-start; /* 文字上面 */
             color: white;
             font-size: 80px;
             -webkit-text-stroke: 3px black;
@@ -64,5 +64,24 @@
         <div class="cat-img" id="p">0</div>
         <!-- <div id="op"></div> -->
     </div>
+    <script>
+        let count = 0;
+        let catImg = document.getElementById('p');
+
+        function addCount() {
+            count++;
+            catImg.innerHTML = count;
+            catImg.id = 'op';
+        }
+
+        let close = ()=> {
+            catImg.id ='p';
+        }
+
+        document.addEventListener('pointerdown', addCount);
+        document.addEventListener('pointerup', close);
+
+
+    </script>
 </body>
 </html>
